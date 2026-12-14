@@ -149,6 +149,14 @@
 <table>
   <tr>
     <td width="50%">
+      <h3>✈️ <a href="https://github.com/swetalin-10/AI-Trip-Optimizer">AI Trip Optimizer</a></h3>
+      <p>B2B trip planning assistant (in progress). A LangGraph pipeline searches flight & hotel options, checks budget rules and proposes an explainable itinerary for a human to approve, plus a RAG assistant that answers travel questions with citations.</p>
+      <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white"/>
+      <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
+      <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white"/>
+      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
+    </td>
+    <td width="50%">
       <h3>🧠 <a href="https://github.com/swetalin-10/MemoraX">MemoraX — AI Learning Platform</a></h3>
       <p>AI-powered study platform that transforms documents into flashcards, quizzes & summaries. Chat with your PDFs using Gemini 2.5 Flash.</p>
       <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
@@ -156,6 +164,8 @@
       <img src="https://img.shields.io/badge/Node.js-43853D?style=flat-square&logo=node.js"/>
       <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square&logo=mongodb"/>
     </td>
+  </tr>
+  <tr>
     <td width="50%">
       <h3>🔭 <a href="https://github.com/swetalin-10/jaeger-genai-poc">Jaeger GenAI Observability</a></h3>
       <p>LFX Mentorship 2026 POC — integrating GenAI capabilities into Jaeger distributed tracing for AI-powered observability.</p>
@@ -163,8 +173,6 @@
       <img src="https://img.shields.io/badge/OpenTelemetry-425CC7?style=flat-square&logo=opentelemetry"/>
       <img src="https://img.shields.io/badge/LFX-0080FF?style=flat-square"/>
     </td>
-  </tr>
-  <tr>
     <td width="50%">
       <h3>📊 <a href="https://github.com/swetalin-10/grafana">Grafana — Observability Platform</a></h3>
       <p>Open-source observability & data visualization platform. Visualize metrics, logs and traces from Prometheus, Loki, Elasticsearch & more.</p>
@@ -172,21 +180,13 @@
       <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white"/>
       <img src="https://img.shields.io/badge/Open%20Source-4CAF50?style=flat-square&logo=github"/>
     </td>
-    <td width="50%">
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
       <h3>🌦️ <a href="https://github.com/swetalin-10/Weather-Aware-Journal">Weather Aware Journal</a></h3>
       <p>A journaling app that enriches your entries with live weather data — log thoughts alongside real-time weather context.</p>
       <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
       <img src="https://img.shields.io/badge/Weather%20API-0096D6?style=flat-square"/>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" align="center">
-      <h3>🛒 <a href="https://github.com/swetalin-10/Product-Store">Product Store — MERN App</a></h3>
-      <p>Full-stack product management app with CRUD operations, REST API, dark/light mode and responsive design. Deployed on Vercel.</p>
-      <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
-      <img src="https://img.shields.io/badge/Node.js-43853D?style=flat-square&logo=node.js"/>
-      <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express"/>
-      <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square&logo=mongodb"/>
     </td>
   </tr>
 </table>
